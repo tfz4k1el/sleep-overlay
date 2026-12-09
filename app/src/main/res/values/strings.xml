@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sleep Overlay</string>
+    <string name="service_label">Global Sleep Overlay</string>
+    <string name="service_description">Captures the screen when idle and overlays a transparent PNG onto Boox sleep screen.</string>
+</resources>
